@@ -11,9 +11,9 @@
     "It is under 400 metres from Ada Lovelace CE High School, with five schools and nurseries within 800 metres.\n\n" +
     "On 23 July 2026 HMPPS told Dr Huq it \"cannot provide confirmation that child sex offenders will be excluded\", " +
     "although its own policy says some Approved Premises near schools are unsuitable for them. " +
-    "We don't know of anyone convicted of such an offence living there; we are asking whether the site was assessed for this.\n\n" +
-    "Residents have asked HMPPS eight questions since autumn 2025. Four have not been answered, two only partly, " +
-    "and two are waiting on Freedom of Information requests. HMPPS won't confirm whether the hostel is open.";
+    "We don't know of anyone convicted of such an offence living there; the MoJ has since said it holds no site-specific placement criteria and that reopening did not require a new site assessment.\n\n" +
+    "Residents have asked HMPPS eight questions since autumn 2025. Four have not been answered and four only partly. " +
+    "HMPPS won't confirm whether the hostel is open.";
 
   var CONCERN = "As residents and parents, we are asking that the right measures are put in place to keep our families, " +
     "pupils at the many local schools, and vulnerable people safe.";
@@ -54,7 +54,7 @@
         "Five schools and nurseries are within 800 metres of it.\n\n" +
         "On 23 July 2026 HMPPS told our MP, Dr Rupa Huq, that it \"cannot provide confirmation that child sex offenders will be excluded\". " +
         "Its own policy says some Approved Premises near schools are unsuitable for people convicted of sexual offences against children. " +
-        "Residents have asked since December 2025 whether this site was assessed under that policy. They have had no answer.\n\n" +
+        "Residents have asked since December 2025 whether this site was assessed under that policy. The Ministry of Justice has since said it holds no site-specific placement criteria and that reopening did not require a new site assessment (FOI reply, 4 Dec 2026).\n\n" +
         "{consulted}\n\n" +
         "Could the school please:\n" +
         "1. Let parents know what the school has been told and what it's doing.\n" +
