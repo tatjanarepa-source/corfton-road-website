@@ -12,7 +12,7 @@
     "On 23 July 2026 HMPPS told Dr Huq it \"cannot provide confirmation that child sex offenders will be excluded\", " +
     "although its own policy says some Approved Premises near schools are unsuitable for them. " +
     "We don't know of anyone convicted of such an offence living there; the MoJ has since said it holds no site-specific placement criteria and that reopening did not require a new site assessment.\n\n" +
-    "Residents have asked HMPPS eight questions since autumn 2025. Four have not been answered and four only partly. " +
+    "Residents have asked HMPPS eight questions since autumn 2025. Four have not been answered, two only partly and two have been answered. " +
     "HMPPS won't confirm whether the hostel is open.";
 
   var CONCERN = "As residents and parents, we are asking that the right measures are put in place to keep our families, " +
